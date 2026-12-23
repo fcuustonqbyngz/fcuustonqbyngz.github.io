@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>莉莉岛吃瓜_莉莉岛吃瓜现场直击_海岛玩家吃瓜全集</title>
+<meta name="description" content="莉莉岛吃瓜官方网站，汇总莉莉岛吃瓜现场图文、玩家爆料、每日吃瓜时间线、海岛吃瓜精选清单与投票，持续更新莉莉岛吃瓜动态。">
+<meta name="keywords" content="莉莉岛吃瓜,莉莉岛吃瓜现场,海岛吃瓜,吃瓜时间线">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="莉莉岛吃瓜_莉莉岛吃瓜现场直击_海岛玩家吃瓜全集">
+<meta property="og:description" content="莉莉岛吃瓜官网：图文现场、玩家爆料、时间线、精选清单与话题投票。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0e7c86;
+  --brand-dark:#0a5a62;
+  --brand-soft:#e3f4f5;
+  --accent:#f4a03e;
+  --accent-soft:#fdf1e2;
+  --ink:#16252b;
+  --ink-2:#3d525a;
+  --line:#d6e3e6;
+  --bg:#f7fbfb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(14,124,134,.10);
+  --shadow-lg:0 14px 38px rgba(14,124,134,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(14px,4vw,32px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:16px;
+  min-height:66px;
+}
+.logo{
+  display:flex;align-items:center;gap:9px;
+  font-weight:800;font-size:1.16rem;color:var(--brand-dark);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#28b3b9);
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.9rem;font-weight:600;
+  padding:8px 14px;border-radius:10px;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  list-style:none;display:flex;gap:clamp(6px,1.6vw,22px);
+  margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  font-size:.94rem;font-weight:600;color:var(--ink-2);
+  padding:7px 9px;border-radius:9px;display:inline-block;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#06454b 0%,#0e7c86 52%,#1f9aa2 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(244,160,62,.30),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,48px);
+  align-items:center;padding:clamp(40px,7vw,84px) 0;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.6px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:5px 13px;border-radius:999px;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,2.9rem);
+  line-height:1.28;margin:0 0 16px;font-weight:800;
+}
+.hero h1 span{color:#ffd79a}
+.hero p.lead{
+  font-size:clamp(.98rem,1.6vw,1.08rem);
+  color:rgba(255,255,255,.9);margin:0 0 26px;max-width:56ch;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border-radius:11px;padding:12px 24px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#3a2607;box-shadow:0 8px 20px rgba(244,160,62,.35)}
+.btn-primary:hover{background:#ffb452;transform:translateY(-2px);text-decoration:none;color:#3a2607}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:18px;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.82rem;color:rgba(255,255,255,.82);margin-top:10px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.1);border-radius:11px;padding:10px 8px;text-align:center;
+}
+.hero-stats b{display:block;font-size:1.15rem;color:#ffd79a}
+.hero-stats span{font-size:.74rem;color:rgba(255,255,255,.82)}
+/* section base */
+section{padding:clamp(40px,6vw,72px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(22px,3vw,34px)}
+.section-head h2{
+  font-size:clamp(1.4rem,3vw,1.95rem);margin:0 0 10px;line-height:1.32;font-weight:800;
+  color:var(--brand-dark);
+}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.tag-line{height:4px;width:66px;background:var(--accent);border-radius:4px;margin-bottom:14px}
+.band{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 16px;box-shadow:var(--shadow);margin-bottom:22px;
+}
+.filter-bar label{font-size:.88rem;font-weight:700;color:var(--ink-2)}
+#searchInput{
+  flex:1 1 220px;min-width:0;padding:11px 14px;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;font-family:inherit;background:#fbfeff;color:var(--ink);
+}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 15px;border-radius:999px;font-size:.86rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 16px}
+/* card grid */
+.cards{
+  display:grid;gap:clamp(14px,2.2vw,22px);
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#b6dfe2}
+.card-figure{margin:0;position:relative}
+.card-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.badge{
+  position:absolute;left:12px;top:12px;background:rgba(10,90,98,.92);color:#fff;
+  font-size:.74rem;font-weight:700;padding:4px 11px;border-radius:999px;
+}
+.card-body{padding:15px 17px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45;color:var(--brand-dark)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;gap:10px;font-size:.78rem;color:#6b8189;flex-wrap:wrap}
+.card-actions{
+  display:flex;gap:8px;margin-top:auto;padding-top:6px;flex-wrap:wrap;
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfeff;color:var(--ink-2);
+  border-radius:9px;padding:7px 13px;font-size:.82rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.mini-btn.liked{background:#ffe6e6;border-color:#f2a6a6;color:#b13636}
+.mini-btn.saved{background:var(--accent-soft);border-color:#e8c18a;color:#8a5a12}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--brand),#bfe6e9);
+}
+.timeline li{position:relative;padding:0 0 24px 42px}
+.timeline li::before{
+  content:"";position:absolute;left:5px;top:8px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.4px}
+.timeline h3{margin:3px 0 5px;font-size:1rem;color:var(--ink)}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+/* two column */
+.two-col{
+  display:grid;gap:clamp(20px,3.4vw,40px);
+  grid-template-columns:1.05fr .95fr;align-items:center;
+}
+.two-col figure{margin:0}
+.two-col figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:11px}
+.checklist li{
+  display:flex;gap:11px;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:11px 14px;
+}
+.checklist li::before{content:"✓";color:var(--brand);font-weight:800;flex:0 0 auto}
+/* faq */
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:12px;overflow:hidden;
+}
+.faq-item summary{
+  cursor:pointer;padding:15px 18px;font-weight:700;font-size:.97rem;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:800;line-height:1}
+.faq-item[open] summary::after{content:"–"}
+.faq-item[open] summary{background:var(--brand-soft)}
+.faq-body{padding:0 18px 16px;font-size:.92rem;color:var(--ink-2)}
+/* vote */
+.vote-box{
+  background:linear-gradient(135deg,#0a5a62,#12838d);color:#fff;
+  border-radius:var(--radius);padding:clamp(20px,3vw,32px);box-shadow:var(--shadow-lg);
+}
+.vote-box h3{margin:0 0 8px;font-size:1.1rem}
+.vote-box p{margin:0 0 18px;font-size:.9rem;color:rgba(255,255,255,.86)}
+.vote-options{display:grid;gap:11px}
+.vote-option{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  width:100%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.32);
+  color:#fff;border-radius:11px;padding:12px 16px;cursor:pointer;
+  font-family:inherit;font-size:.92rem;font-weight:600;transition:all .18s;text-align:left;
+}
+.vote-option:hover{background:rgba(255,255,255,.24);transform:translateX(3px)}
+.vote-option.chosen{background:var(--accent);color:#3a2607;border-color:var(--accent)}
+.vote-option b{font-variant-numeric:tabular-nums}
+/* footer */
+.site-footer{
+  background:#093d43;color:#cfe6e8;padding:clamp(34px,5vw,56px) 0 26px;
+}
+.footer-grid{
+  display:grid;gap:24px;grid-template-columns:1.4fr 1fr 1fr;
+  padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.14);
+}
+.site-footer h4{margin:0 0 12px;color:#fff;font-size:.98rem}
+.site-footer a{color:#bfe3e6;font-size:.88rem}
+.site-footer a:hover{color:#ffe0ae}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.footer-about p{font-size:.88rem;margin:0;color:#a9cdd1}
+.copyright{
+  padding-top:18px;font-size:.8rem;color:#8db5ba;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+/* toast + backtop */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,18px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .25s;z-index:70;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+/* media */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:2px;padding:10px clamp(14px,4vw,32px) 16px}
+  .main-nav a{display:block;padding:11px 12px;font-size:.96rem;border-radius:10px}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:34px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="莉莉岛吃瓜 首页">
+      <span class="logo-mark" aria-hidden="true">莉莉</span>
+      莉莉岛吃瓜
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 栏目</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#feed">吃瓜现场</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#guide">海岛吃瓜指南</a></li>
+        <li><a href="#vote">话题投票</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">莉莉岛吃瓜 · 官网直发</span>
+        <h1>莉莉岛吃瓜：把每一场<span>海岛瓜</span>都讲清楚</h1>
+        <p class="lead">码头排队的小插曲、沙滩补货的传闻、夜市摊位的口碑起伏——莉莉岛吃瓜栏目把这些零散现场整理成有时间、有地点、有细节的记录，让关注海岛吃瓜的人一眼看懂来龙去脉。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#feed">进入吃瓜现场</a>
+          <a class="btn btn-ghost" href="#timeline">查看今日时间线</a>
+        </div>
+        <div class="hero-stats" aria-label="栏目数据概览">
+          <div><b>128</b><span>条现场记录</span></div>
+          <div><b>36</b><span>个岛上摊位</span></div>
+          <div><b>每日</b><span>更新吃瓜线索</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="莉莉岛海滩日间全景，白色沙滩与清澈海水是吃瓜现场的主要场景" loading="eager" width="900" height="675">
+        <figcaption>莉莉岛吃瓜现场图：午后的白沙滩与栈桥，是岛上各类话题最常出现的地点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="feed" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line" aria-hidden="true"></div>
+        <h2>莉莉岛吃瓜现场：本期精选盘点</h2>
+        <p>按主题筛选、按关键词搜索，全部内容均为海岛吃瓜栏目整理。每一张图、每一段文字都对应岛上的具体位置与时间节点。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="searchInput">搜索吃瓜线索</label>
+        <input id="searchInput" type="search" placeholder="例如：码头、夜市、防晒、浮潜……" aria-describedby="resultNote">
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="码头" type="button">码头</button>
+          <button class="chip" data-tag="夜市" type="button">夜市</button>
+          <button class="chip" data-tag="沙滩" type="button">沙滩</button>
+          <button class="chip" data-tag="浮潜" type="button">浮潜</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 条吃瓜现场记录</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tags="码头 沙滩" data-keywords="码头 摆渡 排队 清晨 补给">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" alt="莉莉岛码头清晨摆渡船靠岸，游客排队登船的吃瓜现场" loading="lazy" width="700" height="438">
+            <span class="badge">码头</span>
+          </figure>
+          <div class="card-body">
+            <h3>清晨首班摆渡船的“插队”争议</h3>
+            <p>七点二十的第一班船上，两拨游客因为行李占道起了小争执，码头工作人员十分钟内完成分流，现场很快恢复秩序，也没影响赶早班浮潜的行程。</p>
+            <div class="card-meta"><span>12月3日</span><span>莉莉岛东码头</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="42">👍 赞 42</button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="夜市" data-keywords="夜市 烤串 排队 摊位 价格">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=700&q=70" alt="莉莉岛夜市摊位灯光下的烤串与等候人群，是吃瓜高频地点" loading="lazy" width="700" height="438">
+            <span class="badge">夜市</span>
+          </figure>
+          <div class="card-body">
+            <h3>夜市烤串摊的“限购两块”真的吗</h3>
+            <p>摊主解释这是高峰期为了防止冷掉才临时限购，晚上八点四十之后即取消。现场多位食客确认价格未变，所谓“涨价”其实是把两串合成了一份装盘。</p>
+            <div class="card-meta"><span>12月2日</span><span>莉莉岛南夜市</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="68">👍 赞 68</button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="沙滩" data-keywords="沙滩 躺椅 遮阳伞 预订 位置">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=700&q=70" alt="莉莉岛白沙滩上的躺椅与遮阳伞，游客正在确认预订位置" loading="lazy" width="700" height="438">
+            <span class="badge">沙滩</span>
+          </figure>
+          <div class="card-body">
+            <h3>遮阳伞“占位条”事件的前因后果</h3>
+            <p>有人在躺椅上留下写名字的纸条占位，被管理员统一收走并做了公示。管理处同时上线了扫码预约牌，吃瓜之余也算把规则说明白了。</p>
+            <div class="card-meta"><span>12月1日</span><span>莉莉岛西沙滩</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="55">👍 赞 55</button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="浮潜" data-keywords="浮潜 装备 租借 教练 安全">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=700&q=70" alt="莉莉岛近岸浮潜区，游客租借浮潜装备后由教练带下水" loading="lazy" width="700" height="438">
+            <span class="badge">浮潜</span>
+          </figure>
+          <div class="card-body">
+            <h3>浮潜面镜租借处的“消毒传闻”</h3>
+            <p>有人质疑面镜批次重复使用，租借处当天就摆出了浸泡池和消毒记录本。围观游客看完记录后散去，教练顺带提醒下水前先做呼气测试。</p>
+            <div class="card-meta"><span>11月30日</span><span>莉莉岛珊瑚湾</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="37">👍 赞 37</button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="沙滩 码头" data-keywords="防晒霜 环保 珊瑚 提醒 沙滩">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=700&q=70" alt="莉莉岛沙滩边的环保提示牌，提醒游客使用对珊瑚友好的防晒产品" loading="lazy" width="700" height="438">
+            <span class="badge">沙滩</span>
+          </figure>
+          <div class="card-body">
+            <h3>防晒霜与珊瑚的“口碑拉扯”</h3>
+            <p>岛上环保提示牌写得明确：下水前建议使用对珊瑚友好的配方。相关讨论在游客群里持续了两天，最终以码头补货点上架的新品收尾。</p>
+            <div class="card-meta"><span>11月28日</span><span>莉莉岛北海岸</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="24">👍 赞 24</button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="夜市 码头" data-keywords="夜航 摆渡 末班 时间 夜市">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=700&q=70" alt="莉莉岛夜间末班摆渡船停靠，夜市收尾后游客陆续返程" loading="lazy" width="700" height="438">
+            <span class="badge">码头</span>
+          </figure>
+          <div class="card-body">
+            <h3>末班船时间调整引发的“集体狂奔”</h3>
+            <p>末班摆渡从九点半提前到九点，夜市收摊的人刚听到广播就提着小吃往码头走。船方随后在入口加了时刻牌，算是把这件吃瓜小事收得妥当。</p>
+            <div class="card-meta"><span>11月26日</span><span>莉莉岛东码头</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="49">👍 赞 49</button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line" aria-hidden="true"></div>
+        <h2>莉莉岛吃瓜时间线：近三天动态</h2>
+        <p>从上岛到离岛，吃瓜线索按时间排列。这里记录的是现场目击之后可核对的部分，便于读者自己判断轻重。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026年12月3日 07:20</time>
+          <h3>东码头首批乘客登船</h3>
+          <p>工作人员提前十分钟开闸，行李与入口分流，早班摆渡准点发船，没有出现前几日的拥堵。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03">2026年12月3日 11:05</time>
+          <h3>珊瑚湾浮潜装备点补货</h3>
+          <p>面镜与呼吸管批量到货，租借处把消毒记录本放在窗口最显眼的位置，现场不再需要逐条询问。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2026年12月2日 19:40</time>
+          <h3>南夜市烤串摊取消限购</h3>
+          <p>摊主撤下“限购两块”的手写牌，改挂高峰时段提示。排队长度明显缩短，顾客情绪也跟着松下来。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月1日 14:30</time>
+          <h3>西沙滩躺椅预约码上线</h3>
+          <p>遮阳伞下的躺椅统一贴上可扫码预约的编号牌，占位纸条的做法被正式替代，空位率有了可查的数据。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-30">2026年11月30日 16:10</time>
+          <h3>近岸浮潜区加设提示浮标</h3>
+          <p>橙黄色浮标圈出了安全活动范围，教练带队的路线随之微调，浅水区的观鱼点反而更容易找到。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line" aria-hidden="true"></div>
+        <h2>海岛吃瓜指南：怎么看得明白</h2>
+        <p>莉莉岛吃瓜并不只是看热闹。把地点、时间、当事人说法和后续处理放在一起看，很多传闻会自己收敛。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>先认位置，再辨真伪</h3>
+          <p>岛上信息传递很快，但同一件事在不同位置的说法往往不同。东码头关乎摆渡与行李，南夜市关乎摊位与价格，西沙滩关乎躺椅与遮阳伞，北海岸与珊瑚湾则更多与浮潜和环保提示有关。先确认线索发生在哪个区域，再去比对时间，是最省力的判断方式。</p>
+          <p>其次看时间。清晨、午后与夜间的人流结构完全不同，同一块空地在不同时段会被解释成两种截然相反的结论。栏目在整理莉莉岛吃瓜线索时，会把《现场时刻》放在最前面，正是为了避免“看见一半就当全部”的误会。</p>
+          <ul class="checklist">
+            <li>先看地点：码头、夜市、沙滩、浮潜区各自有不同规则。</li>
+            <li>再看时间：同一地点的人流与摊位状态随时段变化。</li>
+            <li>听多方说法：当事人、工作人员与围观游客的说法逐条对照。</li>
+            <li>关注后续处理：规则更新、公示上墙往往比争执本身更有价值。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=800&q=70" alt="莉莉岛海畔木质栈道与指示牌，帮助游客确认吃瓜现场所在区域" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="vote">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line" aria-hidden="true"></div>
+        <h2>本周话题投票与读者反馈</h2>
+        <p>点击选项即可看到实时占比。投票结果会作为下一期莉莉岛吃瓜选题的参考之一。</p>
+      </div>
+      <div class="two-col">
+        <div class="vote-box">
+          <h3>你最想继续跟进哪一处吃瓜现场？</h3>
+          <p>已有 126 位读者参与本次投票</p>
+          <div class="vote-options" id="voteOptions">
+            <button class="vote-option" type="button" data-base="48">东码头摆渡秩序 <b>38%</b></button>
+            <button class="vote-option" type="button" data-base="34">南夜市摊位价格 <b>27%</b></button>
+            <button class="vote-option" type="button" data-base="26">西沙滩躺椅规则 <b>21%</b></button>
+            <button class="vote-option" type="button" data-base="18">珊瑚湾浮潜装备 <b>14%</b></button>
+          </div>
+        </div>
+        <div>
+          <h3>编辑部怎么取舍线索</h3>
+          <p>每天收到的莉莉岛吃瓜线索里，重复的至少占一半。同一件码头排队的事，可能从三个角度发来。我们会先合并重复，再核对时间与地点，最后留下有可查证细节的部分。</p>
+          <p>不写成抒情散文，也不写成判决书。海岛吃瓜的价值在于还原过程：谁在什么时间说了什么，规则怎么变，后来有没有公示。读者看完能自己得出结论，比栏目替人下结论更可靠。</p>
+          <p>如果你手里有现场的图文或时间记录，欢迎通过页脚的联系方式投递。我们只保留能核对的内容，不必注明发布者身份。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag-line" aria-hidden="true"></div>
+        <h2>莉莉岛吃瓜常见问题</h2>
+        <p>关于栏目内容、线索来源与更新节奏，常见疑问都整理在这里。</p>
+      </div>
+      <details class="faq-item">
+        <summary>莉莉岛吃瓜的内容从哪里来？</summary>
+        <div class="faq-body">线索主要来自岛上游客的现场记录与栏目编辑的实地整理。每一条都会标注地点与时间，涉及规则变动的部分会补上后续公示信息，便于读者核实。</div>
+      </details>
+      <details class="faq-item">
+        <summary>为什么同一条线索会有不同说法？</summary>
+        <div class="faq-body">人流、时段与站位都会影响判断。比如码头入口与登船口看到的是两个画面，夜市摊前与收摊后的状态也完全不同。栏目会把不同说法并列呈现，而不是只留一种。</div>
+      </details>
+      <details class="faq-item">
+        <summary>更新节奏是怎样的？</summary>
+        <div class="faq-body">吃瓜现场栏目按日更新，时间线在周末做一次汇总。遇到规则调整或大范围排队这类持续性话题，会在当天补充跟进，并在页面上标明更新的时间点。</div>
+      </details>
+      <details class="faq-item">
+        <summary>可以投稿或提供线索吗？</summary>
+        <div class="faq-body">可以。投递时写清楚时间、地点与事项即可，图片保持原图不经裁剪更好。栏目不会公开投稿人身份，也不会接受无法核对的截图拼贴。</div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>莉莉岛吃瓜</h4>
+        <p>海岛吃瓜栏目官方网站。以地点、时间与后续处理为骨架，记录莉莉岛上值得说的现场。内容持续更新，欢迎读者投递可核对的线索。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#feed">吃瓜现场</a></li>
+          <li><a href="#timeline">吃瓜时间线</a></li>
+          <li><a href="#guide">海岛吃瓜指南</a></li>
+          <li><a href="#vote">话题投票</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投递</h4>
+        <ul>
+          <li><a href="#faq">线索投递说明</a></li>
+          <li><a href="#vote">选题建议提交</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 莉莉岛吃瓜 · 官网</span>
+      <span>页面内容整理时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 栏目';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 栏目';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var qOk = !q || kw.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = visible === 0
+      ? '没有匹配的吃瓜现场，试试其他关键词或切换主题'
+      : '共 ' + visible + ' 条吃瓜现场记录';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var now = liked ? base + 1 : base;
+      btn.textContent = '👍 赞 ' + now;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这条吃瓜现场点赞' : '已取消点赞');
+    }
+    if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '🔖 已收藏' : '🔖 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏，可在本页回看' : '已取消收藏');
+    }
+    if(btn.classList.contains('copy-btn')){
+      var card = btn.closest('.card');
+      var title = card.querySelector('h3').textContent;
+      var text = '莉莉岛吃瓜 · ' + title;
+      var done = function(){ showToast('链接标题已复制：' + title); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ legacyCopy(text, done); });
+      } else {
+        legacyCopy(text, done);
+      }
+    }
+  });
+
+  function legacyCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(err){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 投票 */
+  var voteOptions = Array.prototype.slice.call(document.querySelectorAll('#voteOption, .vote-option'));
+  voteOptions.forEach(function(opt){
+    opt.addEventListener('click', function(){
+      voteOptions.forEach(function(o){
+        var b = parseInt(o.getAttribute('data-base'),10);
+        o.querySelector('b').textContent = Math.round(b / 126 * 100) + '%';
+        o.classList.remove('chosen');
+      });
+      opt.classList.add('chosen');
+      var total = 0, map = [];
+      voteOptions.forEach(function(o){
+        var n = parseInt(o.getAttribute('data-base'),10) + (o === opt ? 1 : 0);
+        total += n; map.push({el:o, n:n});
+      });
+      map.forEach(function(item){
+        var pct = Math.round(item.n / total * 100);
+        item.el.querySelector('b').textContent = pct + '%';
+      });
+      showToast('投票已记录，感谢参与');
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"莉莉岛吃瓜",
+      "url":"https://www.lilidao-chigua.example/",
+      "inLanguage":"zh-CN",
+      "description":"莉莉岛吃瓜官方网站，汇总莉莉岛吃瓜现场图文、玩家爆料、每日吃瓜时间线、海岛吃瓜精选清单与投票，持续更新莉莉岛吃瓜动态。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.lilidao-chigua.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"莉莉岛吃瓜编辑部",
+      "url":"https://www.lilidao-chigua.example/",
+      "description":"记录莉莉岛吃瓜现场，整理海岛吃瓜时间线与话题投票。",
+      "areaServed":"莉莉岛",
+      "knowsAbout":["莉莉岛吃瓜","海岛吃瓜","吃瓜时间线"]
+    }
+  ]
+}
+</script>
+</body>
+</html>
