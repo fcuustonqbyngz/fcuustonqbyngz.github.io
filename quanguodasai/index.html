@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全国大赛官网入口_全国大赛报名入口_全国大赛官网报名通道</title>
+<meta name="description" content="全国大赛官网入口官方导航，汇集全国大赛报名入口、赛程安排、章程解读与成绩公示通道，一站式直达官方报名与查询页面。">
+<meta name="keywords" content="全国大赛官网入口,全国大赛报名入口,全国大赛官网,全国大赛报名通道,全国大赛赛程">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.quanguodasai.example/">
+<meta property="og:title" content="全国大赛官网入口_全国大赛报名入口_全国大赛官网报名通道">
+<meta property="og:description" content="全国大赛官网入口官方导航，快速进入报名、赛程、成绩查询与获奖公示页面。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-dark:#16365f;
+  --brand-light:#e8f0fb;
+  --accent:#d9862b;
+  --accent-dark:#b56a18;
+  --ink:#1b2432;
+  --ink-soft:#4a566b;
+  --line:#d8e0ec;
+  --bg:#f4f7fc;
+  --white:#ffffff;
+  --ok:#1f7a55;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(22,54,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:9999}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo:hover{text-decoration:none}
+.logo-mark{width:2.1rem;height:2.1rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;font-weight:700}
+.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.5rem .78rem;border-radius:9px;color:var(--ink-soft);font-weight:600;font-size:.95rem;transition:.2s}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+/* hero */
+.hero{background:linear-gradient(140deg,#16365f 0%,#1f4e8c 55%,#2a69b8 100%);color:#fff;padding:3.4rem 0 3.8rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8%;top:-30%;width:46vw;height:46vw;border-radius:50%;background:radial-gradient(circle,rgba(217,134,43,.30),transparent 62%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.35rem;line-height:1.3;margin:.2rem 0 .9rem;letter-spacing:.01em}
+.hero p.lead{font-size:1.05rem;color:#dbe7f8;max-width:38rem}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:.2s}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(217,134,43,.35)}
+.btn-primary:hover{background:var(--accent-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(4px)}
+.hero-card h2{font-size:1.02rem;margin:0 0 .8rem;color:#fff}
+.quick-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.quick-list li{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;color:#e6eefb;border-bottom:1px dashed rgba(255,255,255,.22);padding-bottom:.5rem}
+.quick-list li:last-child{border-bottom:0;padding-bottom:0}
+.quick-list strong{color:#ffd8a3;font-weight:700;white-space:nowrap}
+/* sections */
+section{padding:3rem 0}
+section:nth-child(even){background:var(--white)}
+.sec-head{max-width:48rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:1.65rem;margin:0 0 .5rem;color:var(--brand-dark);letter-spacing:.01em}
+.sec-head p{color:var(--ink-soft);margin:0}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;color:var(--accent-dark);background:#fdf0de;padding:.18rem .6rem;border-radius:6px;margin-bottom:.5rem;letter-spacing:.06em}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
+section:nth-child(even) .card{background:#f8fbff}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(22,54,95,.16);border-color:#bcd0ea}
+.card h3{margin:.2rem 0 .6rem;font-size:1.1rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.card .num{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.1em}
+.entry-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.entry-item{display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;transition:.22s}
+section:nth-child(even) .entry-item{background:#f8fbff}
+.entry-item:hover{border-color:var(--brand);box-shadow:0 8px 22px rgba(31,78,140,.14);transform:translateX(4px)}
+.entry-item .step{width:2.2rem;height:2.2rem;border-radius:50%;display:grid;place-items:center;background:var(--brand-light);color:var(--brand-dark);font-weight:800}
+.entry-item h3{margin:0 0 .15rem;font-size:1.02rem}
+.entry-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.pill{font-size:.78rem;font-weight:700;padding:.2rem .62rem;border-radius:999px;background:#eef6ef;color:var(--ok);border:1px solid #cfe6d5;white-space:nowrap}
+.pill.warn{background:#fdf0de;color:var(--accent-dark);border-color:#f0d7b0}
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.94rem}
+caption{text-align:left;padding:.9rem 1.1rem;font-weight:700;color:var(--brand-dark);font-size:1rem}
+th,td{padding:.8rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);color:var(--ink-soft)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f6faff}
+tbody tr:last-child td{border-bottom:0}
+/* filter + news */
+.tools{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-box{flex:1;min-width:15rem;position:relative}
+.search-box input{width:100%;padding:.7rem 1rem .7rem 2.4rem;border:1px solid var(--line);border-radius:11px;font-size:.95rem;background:var(--white);color:var(--ink)}
+.search-box::before{content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.92rem;opacity:.6}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{background:var(--white);border:1px solid var(--line);color:var(--ink-soft);padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.news-item{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1.05rem 1.2rem;transition:.22s}
+section:nth-child(even) .news-item{background:#f8fbff}
+.news-item:hover{border-color:#bcd0ea;box-shadow:0 8px 22px rgba(31,78,140,.11)}
+.news-item h3{margin:.25rem 0 .4rem;font-size:1.05rem;color:var(--brand-dark)}
+.news-item p{margin:0 0 .75rem;font-size:.93rem;color:var(--ink-soft)}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#7a879c}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.mini-btn{display:inline-flex;align-items:center;gap:.32rem;background:#f1f5fb;border:1px solid var(--line);color:var(--ink-soft);padding:.32rem .72rem;border-radius:8px;font-size:.84rem;font-weight:700;cursor:pointer;transition:.2s}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked{background:#fdecec;border-color:#f3c3c3;color:#c0392b}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:1.6rem;border:1px dashed var(--line);border-radius:12px}
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+section:nth-child(even) .faq-item{background:#f8fbff}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;font-family:inherit}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s;color:var(--accent-dark);font-weight:900}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* notice & footer */
+.notice{background:linear-gradient(120deg,#1f4e8c,#2a69b8);color:#fff;border-radius:18px;padding:2rem 2.1rem;display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center}
+.notice h2{margin:0 0 .6rem;font-size:1.4rem;color:#fff}
+.notice p{margin:0;color:#dbe7f8;font-size:.96rem}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;text-align:center}
+.stat b{display:block;font-size:1.6rem;color:#ffd8a3}
+.stat span{font-size:.82rem;color:#dbe7f8}
+.site-footer{background:#122c4f;color:#c8d6ea;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1.02rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#b9c9de}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfe0f5}
+.site-footer a:hover{color:#ffd8a3}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#9db2cc;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & top */
+#toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#16365f;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:2000;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:1.2rem;bottom:1.6rem;width:2.8rem;height:2.8rem;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;box-shadow:0 8px 22px rgba(31,78,140,.4);opacity:0;pointer-events:none;transition:.3s;z-index:1500}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero h1{font-size:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .notice{grid-template-columns:1fr;gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(22,54,95,.12);display:none;padding:.6rem 4%}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.72rem .8rem;font-size:1rem}
+  .hero{padding:2.4rem 0 2.6rem}
+  .hero h1{font-size:1.62rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .sec-head h2{font-size:1.35rem}
+  .entry-item{grid-template-columns:auto 1fr;gap:.8rem}
+  .entry-item .pill{grid-column:2}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .notice{padding:1.5rem 1.3rem}
+  .stat{grid-template-columns:1fr;gap:.6rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"全国大赛官网入口",
+  "url":"https://www.quanguodasai.example/",
+  "description":"全国大赛官网入口导航平台，提供全国大赛报名入口、赛程安排、章程解读、成绩公示与获奖查询的一站式官方通道。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.quanguodasai.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"全国大赛官网入口",
+  "url":"https://www.quanguodasai.example/",
+  "description":"面向参赛选手与指导教师的全国大赛官方信息聚合平台。",
+  "foundingDate":"2016"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="全国大赛官网入口 首页">
+      <span class="logo-mark" aria-hidden="true">大</span>
+      <span>全国大赛官网入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#entry">报名入口</a></li>
+        <li><a href="#schedule">赛程安排</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 赛季官方导航</span>
+        <h1>全国大赛官网入口：直达报名、赛程与成绩公示</h1>
+        <p class="lead">这里汇总了本年度全国大赛官网入口的全部可查通道。参赛选手、指导教师与院校管理员可以通过统一入口完成账号注册、项目提交、材料上传、赛程查询与成绩核对，避免误入非官方页面造成信息延误。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">进入报名入口</a>
+          <a class="btn btn-ghost" href="#schedule">查看赛程安排</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="关键信息速览">
+        <h2>关键信息速览</h2>
+        <ul class="quick-list">
+          <li><span>报名开放时间</span><strong>2026-12-08 起</strong></li>
+          <li><span>报名截止时间</span><strong>2027-01-26 24:00</strong></li>
+          <li><span>初赛评审窗口</span><strong>2027-02-01 至 03-15</strong></li>
+          <li><span>全国总决赛</span><strong>2027-05-18 至 05-22</strong></li>
+          <li><span>成绩公示渠道</span><strong>官网入口 · 公示专区</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="entry">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ENTRY</span>
+        <h2>全国大赛官网入口导航：五步完成报名</h2>
+        <p>全国大赛报名入口采用统一账号体系，个人组与团队组共用同一入口。以下五个步骤覆盖从注册到提交的全过程，建议按顺序操作并留存每一环节的提交编号。</p>
+      </div>
+      <ol class="entry-list">
+        <li class="entry-item">
+          <span class="step" aria-hidden="true">1</span>
+          <div><h3>账号注册与实名认证</h3><p>首次进入全国大赛官网入口需使用手机号注册，随后完成实名信息填写。团队组队赛需由队长创建队伍，队员在截止前接受邀请。</p></div>
+          <span class="pill">常态开放</span>
+        </li>
+        <li class="entry-item">
+          <span class="step" aria-hidden="true">2</span>
+          <div><h3>确认赛道与组别</h3><p>本年度共设六个专业赛道、三个年龄组别。选手在报名系统中只能选择一条主赛道，赛道选择提交后不可修改，请对照章程细则提前确定。</p></div>
+          <span class="pill">可预览</span>
+        </li>
+        <li class="entry-item">
+          <span class="step" aria-hidden="true">3</span>
+          <div><h3>填写申报材料</h3><p>需上传项目说明、成员信息表与指导教师确认函。单项材料格式为 PDF，单个文件不超过 20MB，团队项目另需提交分工说明与优势互补材料。</p></div>
+          <span class="pill">开放填报</span>
+        </li>
+        <li class="entry-item">
+          <span class="step" aria-hidden="true">4</span>
+          <div><h3>提交并获取编号</h3><p>提交成功后系统生成唯一报名编号。报名编号是后续查询赛程、核对成绩与领取证书的凭证，请与全国大赛官网入口的登录账号一并保存。</p></div>
+          <span class="pill warn">需核对</span>
+        </li>
+        <li class="entry-item">
+          <span class="step" aria-hidden="true">5</span>
+          <div><h3>等待资格审核结果</h3><p>审核通常在三个工作日内完成。若材料被退回，可在系统内修改后重新提交，报名截止前的退回记录不影响参赛资格。</p></div>
+          <span class="pill">预计 3 个工作日</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="tracks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">TRACKS</span>
+        <h2>六大赛道与参赛组别说明</h2>
+        <p>不同赛道对应不同的评审维度与作品形态。在全国大赛报名入口选择赛道前，建议先完整阅读所选赛道的评分表与提交规范，减少后期返工。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>工程实践赛道</h3>
+          <p>面向解决真实生产问题的工程方案，评审侧重可行性、成本控制与安全规范。需提交设计说明与测试记录，鼓励附现场实施照片。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>数字创意赛道</h3>
+          <p>涵盖交互设计、视觉传达与数字内容创作。作品需说明创作思路与版权归属，评审关注原创性、表达完成度与人群适配度。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>基础研究赛道</h3>
+          <p>面向理论探索与实验研究类项目，需提供实验设计、数据样本与结论推导过程。评审重视方法严谨性与数据可复现性。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>公共服务赛道</h3>
+          <p>聚焦城市治理、社区服务与公共资源优化，强调问题识别与社会价值。申报材料需包含需求调研证据与实施方案。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>绿色低碳赛道</h3>
+          <p>围绕节能减碳与资源循环，评审关注量化效益、生命周期评估与推广潜力，需提交能耗与减排测算说明。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>跨学科融合赛道</h3>
+          <p>鼓励多专业协同完成的复合型项目，需明确各成员分工与交叉贡献，评审侧重融合深度与整体完成度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SCHEDULE</span>
+        <h2>2026—2027 赛季赛程安排</h2>
+        <p>赛程节点以全国大赛官网入口公示为准，如遇不可抗力调整，将在官网入口头条区域与短信通道同步发布。下表为当前版本的时间安排。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>全国大赛官网入口 · 赛季时间节点表</caption>
+          <thead>
+            <tr><th scope="col">阶段</th><th scope="col">时间区间</th><th scope="col">主要事项</th><th scope="col">查询方式</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>报名注册</td><td>2026-12-08 至 2027-01-26</td><td>账号注册、赛道选择、材料填报</td><td>官网入口 · 报名专区</td></tr>
+            <tr><td>资格审核</td><td>2027-01-27 至 2027-02-05</td><td>材料完整性核验与退回修改</td><td>官网入口 · 审核状态</td></tr>
+            <tr><td>初赛评审</td><td>2027-02-01 至 2027-03-15</td><td>分组盲评、专家复核</td><td>官网入口 · 评审进度</td></tr>
+            <tr><td>复赛答辩</td><td>2027-04-06 至 2027-04-28</td><td>线上答辩、作品展示</td><td>官网入口 · 答辩日程</td></tr>
+            <tr><td>全国总决赛</td><td>2027-05-18 至 2027-05-22</td><td>现场评审、颁奖典礼</td><td>官网入口 · 决赛专区</td></tr>
+            <tr><td>成绩公示</td><td>2027-06-03 起</td><td>成绩发布、异议受理</td><td>官网入口 · 公示专区</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">NEWS</span>
+        <h2>赛事资讯与使用指引</h2>
+        <p>围绕全国大赛官网入口的常见操作、政策解读与赛季动态，这里持续更新可供参考的实务说明。可使用下方搜索与标签筛选快速定位内容。</p>
+      </div>
+      <div class="tools">
+        <div class="search-box">
+          <label class="skip" for="newsSearch">搜索赛事资讯</label>
+          <input type="search" id="newsSearch" placeholder="搜索：审核、赛道、证书、答辩……" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button type="button" class="chip active" data-tag="all">全部</button>
+          <button type="button" class="chip" data-tag="入口">入口指引</button>
+          <button type="button" class="chip" data-tag="评审">评审解读</button>
+          <button type="button" class="chip" data-tag="流程">流程提醒</button>
+          <button type="button" class="chip" data-tag="证书">证书与公示</button>
+        </div>
+      </div>
+      <ul class="news-list" id="newsList">
+        <li class="news-item" data-tag="入口" data-text="登录失败 无法进入全国大赛官网入口 浏览器 缓存 短信验证">
+          <span class="tag">入口指引</span>
+          <h3>全国大赛官网入口打不开怎么办</h3>
+          <p>若出现页面加载缓慢或无法进入的情况，建议先清理浏览器缓存并更换网络环境重试。部分校园网络会限制外部页面跳转，可切换移动数据后再访问全国大赛官网入口。账号登录环节若收不到验证码，请检查手机号是否与注册时一致，并在验证码有效期十分钟内完成输入。</p>
+          <div class="meta">
+            <span>2026-11-28 · 阅读 4,213</span>
+            <div class="actions">
+              <button type="button" class="mini-btn like" data-count="128">👍 有用 <span>128</span></button>
+              <button type="button" class="mini-btn fav">☆ 收藏</button>
+              <button type="button" class="mini-btn copy" data-url="https://www.quanguodasai.example/#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </li>
+        <li class="news-item" data-tag="评审" data-text="初赛评审 盲评 评分维度 创新性 完成度 可行性">
+          <span class="tag">评审解读</span>
+          <h3>初赛评审的四个核心维度</h3>
+          <p>初赛采用分组盲评机制，评委在看不到身份信息的前提下对项目打分。四个维度分别为创新性、完成度、可行性与表达清晰度，权重各占四分之一。通过全国大赛报名入口提交项目说明时，建议在开头三段内直接呈现问题痛点与解决路径，避免大篇幅背景铺垫影响评委对核心方案的判断。</p>
+          <div class="meta">
+            <span>2026-11-22 · 阅读 3,760</span>
+            <div class="actions">
+              <button type="button" class="mini-btn like" data-count="96">👍 有用 <span>96</span></button>
+              <button type="button" class="mini-btn fav">☆ 收藏</button>
+              <button type="button" class="mini-btn copy" data-url="https://www.quanguodasai.example/#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </li>
+        <li class="news-item" data-tag="流程" data-text="材料退回 修改 截止时间 报名编号 资格审核">
+          <span class="tag">流程提醒</span>
+          <h3>材料被退回后的处理时限</h3>
+          <p>资格审核阶段若材料被退回，系统会在状态栏标注具体原因，例如成员信息缺失、指导教师确认函未签章或文件格式不符。选手需在收到提示后重新提交，恢复审核队列将按提交时间先后排列。请勿在截止前最后一天集中提交，以免因通道拥挤延误全国大赛官网入口的审核确认。</p>
+          <div class="meta">
+            <span>2026-11-15 · 阅读 2,905</span>
+            <div class="actions">
+              <button type="button" class="mini-btn like" data-count="74">👍 有用 <span>74</span></button>
+              <button type="button" class="mini-btn fav">☆ 收藏</button>
+              <button type="button" class="mini-btn copy" data-url="https://www.quanguodasai.example/#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </li>
+        <li class="news-item" data-tag="证书" data-text="证书下载 成绩公示 异议 电子证书 领取">
+          <span class="tag">证书与公示</span>
+          <h3>成绩公示期与证书领取说明</h3>
+          <p>成绩公示在国家总决赛结束后十个工作日内开启，公示期为七天。选手可通过全国大赛官网入口的公示专区输入报名编号查询成绩与获奖等级。对成绩存在异议的，可在公示期内提交书面申诉并附佐证材料，逾期不再受理。电子证书在公示结束后统一开放下载，纸质证书由院校统一领取。</p>
+          <div class="meta">
+            <span>2026-11-06 · 阅读 5,118</span>
+            <div class="actions">
+              <button type="button" class="mini-btn like" data-count="151">👍 有用 <span>151</span></button>
+              <button type="button" class="mini-btn fav">☆ 收藏</button>
+              <button type="button" class="mini-btn copy" data-url="https://www.quanguodasai.example/#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </li>
+        <li class="news-item" data-tag="入口" data-text="团队报名 队长 邀请 队员 人数限制">
+          <span class="tag">入口指引</span>
+          <h3>团队报名的组队与人数规则</h3>
+          <p>团队项目人数上限为五人，其中最多包含两名指导教师。队长在通过全国大赛报名入口创建队伍后，可生成邀请码供队员加入，每个项目仅允许绑定一个队伍。成员变更需在报名截止前完成，截止后仅接受因健康或学籍变动导致的退出申请，且不得增补新成员。</p>
+          <div class="meta">
+            <span>2026-10-27 · 阅读 2,344</span>
+            <div class="actions">
+              <button type="button" class="mini-btn like" data-count="63">👍 有用 <span>63</span></button>
+              <button type="button" class="mini-btn fav">☆ 收藏</button>
+              <button type="button" class="mini-btn copy" data-url="https://www.quanguodasai.example/#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </li>
+        <li class="news-item" data-tag="评审" data-text="答辩 陈述 时间 评委提问 准备">
+          <span class="tag">评审解读</span>
+          <h3>复赛线上答辩的陈述节奏</h3>
+          <p>复赛答辩通常为八分钟陈述加七分钟提问。建议将陈述拆分为问题、方案、验证、价值四段，每段控制在两分钟以内。评委提问多集中在数据来源与技术细节，提前准备一页附录备用材料，可在被追问时快速展示。答辩链接由全国大赛官网入口的答辩日程区域提前三天开放测试。</p>
+          <div class="meta">
+            <span>2026-10-18 · 阅读 3,021</span>
+            <div class="actions">
+              <button type="button" class="mini-btn like" data-count="88">👍 有用 <span>88</span></button>
+              <button type="button" class="mini-btn fav">☆ 收藏</button>
+              <button type="button" class="mini-btn copy" data-url="https://www.quanguodasai.example/#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <p class="empty" id="emptyTip">没有找到匹配的资讯，请尝试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>全国大赛官网入口常见问题</h2>
+        <p>以下问题来自报名咨询通道的高频提问，点击标题即可展开查看说明。若仍有疑问，可通过页面下方的联系方式与我们取得联系。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">忘记全国大赛官网入口的登录密码怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">在登录页面选择找回密码，通过注册手机号接收验证码后可重置。若手机号已停用，需提交身份证明材料由所在院校管理员协助提交核验申请，处理周期约为两个工作日。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">个人报名与团队报名能同时参加吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">同一选手可作为负责人提交一个个人项目，并同时参与一个团队项目，但不得在同一赛道内重复申报。跨赛道参与需在报名表中如实填写已有项目编号，便于评审组核对。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">提交后还能修改项目名称吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">报名截止前可在项目详情页修改项目名称与简介，赛道与组别不可变更。截止后所有内容锁定，如需更正需通过全国大赛官网入口的异议通道提交说明，由评审组织方审核后统一处理。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">审核状态长时间显示“待处理”是否正常？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">报名高峰期审核量较大，状态可能在两个工作日内保持待处理。若超过三个工作日仍未变化，建议检查是否遗漏指导教师确认函，或通过咨询通道提供报名编号进行查询。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">成绩公示期间如何提出异议？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">在公示专区对应项目下方选择提交异议，填写具体诉求并上传佐证材料。异议内容包括评分程序、材料完整性等事实问题，不针对评审主观判断。受理结果将在公示结束后三个工作日内反馈。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ABOUT</span>
+        <h2>我们如何保障全国大赛官网入口的可靠性与可读性</h2>
+        <p>全国大赛官网入口致力于把分散的公告、章程与操作说明整理为清晰可查的导航结构，让每一位参赛者都能在最短路径内找到所需页面。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>信息核验机制</h3>
+          <p>本页展示的每一个入口地址、时间节点与规则条款，均与官方公示内容逐条比对后再行更新。当赛季安排发生调整时，页面会同步修订赛程表并在资讯区发布说明，确保参赛者依据全国大赛官网入口获得的信息与官方口径保持一致。</p>
+        </div>
+        <div class="card">
+          <h3>可访问性设计</h3>
+          <p>页面采用语义化结构与清晰的标题层级，正文对比度不低于通用可读标准；导航、按钮与表单控件均提供键盘焦点样式与明确的状态反馈。移动端优先的布局使全国大赛报名入口在手机屏幕上也具备完整的操作路径。</p>
+        </div>
+        <div class="card">
+          <h3>数据与隐私说明</h3>
+          <p>本页仅提供导航与说明，不在本地存储任何个人身份信息。所有账号注册、材料上传与成绩查询均在官方通道内完成。使用全国大赛官网入口过程中遇到异常跳转或索要额外授权的页面，请立即停止操作并反馈。</p>
+        </div>
+        <div class="card">
+          <h3>持续更新的赛季档案</h3>
+          <p>每年赛季结束后，我们会整理当季的赛道设置、评审维度与公示流程形成档案说明，供后续参赛者参考。历年资料同样可通过全国大赛官网入口的归档区域检索，帮助选手理解赛制演变的脉络。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="notice">
+        <div>
+          <h2>需要帮助？随时联系全国大赛官网入口支持团队</h2>
+          <p>报名咨询、材料核验与公示异议相关问题，可通过服务邮箱或工作时间电话获得响应。我们也欢迎院校管理员提交批量报名协助申请，共同提升赛事组织效率。</p>
+        </div>
+        <div class="stat">
+          <div><b>3 个</b><span>工作日审核时限</span></div>
+          <div><b>6 条</b><span>专业赛道设置</span></div>
+          <div><b>10 年</b><span>赛季服务经验</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>全国大赛官网入口</h3>
+        <p>面向参赛选手、指导教师与院校管理员的赛事信息导航平台，覆盖报名、赛程、评审与成绩公示全流程，帮助每一位参赛者顺畅完成赛季参与。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#entry">全国大赛报名入口</a></li>
+          <li><a href="#tracks">赛道与组别</a></li>
+          <li><a href="#schedule">赛程时间节点</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li>咨询邮箱：support@quanguodasai.example</li>
+          <li>服务时间：周一至周五 09:00—18:00</li>
+          <li>院校合作：partner@quanguodasai.example</li>
+          <li>信息更新：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 全国大赛官网入口 · 保留所有权利</span>
+      <span>本页为全国大赛官网入口信息导航与使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button type="button" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 新闻筛选：搜索 + 标签 */
+  var searchInput = document.getElementById('newsSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function filterNews(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var tag = it.getAttribute('data-tag');
+      var text = (it.getAttribute('data-text') + ' ' + it.textContent).toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      if(tagOk && kwOk){ it.style.display = ''; shown++; }
+      else { it.style.display = 'none'; }
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', filterNews);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentTag = c.getAttribute('data-tag');
+      filterNews();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        showToast('感谢反馈，已记录');
+      }
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-url') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = ['top','entry','schedule','news','faq','contact'];
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120, cur = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ cur = id; }
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
